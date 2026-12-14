@@ -8,5 +8,5 @@
 | :---: | --- |
 | 1 | [Blockchain](01.Semester/Blockchain/index.md) |
 | 2 | Fundamentals of Information Security |
-| 3 | Applied Artificial Intelligence |
+| 3 | [Applied Artificial Intelligence](01.Semester/Applied%20Artificial%20Intelligence%20Practicals/index.md) |
 | 4 | Introduction to Data Science and Big Data Analytics |
