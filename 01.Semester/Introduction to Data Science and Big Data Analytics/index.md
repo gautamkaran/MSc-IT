@@ -10,3 +10,11 @@
 | 06 | [To apply K-Means clustering to a customer dataset using age, income and spending score, determine the optimal number of clusters using the Elbow Method, and visualize the clusters using a scatterplot](./06.Practical.md) |
 | 07 | [Part A :- Execute basic commands (mkdir, put, get, ls) to upload and retrieve files Using Ubuntu on Windows. <br> Part B :- To write and execute a simple PySpark program to count words.](./07.Practical.md)|
 | 08 | [To perform sentiment analysis on customer reviews using text cleaning, Tokenization, stopword removal, lemmatization, and sentiment classification into Positive, Negative, and Neutral.](./08.Practical.md) |
+
+
+> [!IMPORTANT]  
+> **Install required Python libraries**   
+> The following libraries are used across the Python practicals. Install them with:
+> ```bash
+> pip install pandas numpy matplotlib seaborn scikit-learn nltk pyspark
+> ```
