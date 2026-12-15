@@ -14,7 +14,7 @@
 
 > [!IMPORTANT]  
 > **Install required Python libraries**   
-> The following libraries are used across the Python practicals. Install them with:
+> The following libraries are used across the BDDS practicals. Install them with:
 > ```bash
 > pip install pandas numpy matplotlib seaborn scikit-learn nltk pyspark
 > ```
