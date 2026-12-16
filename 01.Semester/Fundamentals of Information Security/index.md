@@ -2,7 +2,7 @@
 
 | Sr. No. | Practicals Title |
 |:---:|---|
-| 1 | Checking Data Integrity Using Simple Parity Check |
+| 1 | [Checking Data Integrity Using Simple Parity Check](./01.Practical.md) |
 | 2 | Checking Data Integrity Using Two-Dimensional Parity Check |
 | 3 | Fundamentals of Computers: Finding IP Address and MAC Address |
 | 4 | Information Gathering Tool |
