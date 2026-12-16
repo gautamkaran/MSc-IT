@@ -1,0 +1,26 @@
+> # **Aim:** Fundamentals of Computers: Finding IP Address and MAC Address
+
+**Commands:**
+```cmd
+ipconfig /all
+getmac /v /fo list
+```
+
+**Procedure:**
+1. Open Command Prompt (`cmd`).
+2. Type `ipconfig /all` and press Enter.
+3. Note the IPv4 Address, Subnet Mask, Default Gateway and Physical Address (MAC).
+4. Type `getmac /v /fo list` to display MAC addresses of all network adapters.
+5. Match the active adapter's MAC address.
+
+**Sample Output:**
+```text
+IPv4 Address     : 192.168.1.24
+Subnet Mask      : 255.255.255.0
+Default Gateway  : 192.168.1.1
+Physical Address : A4-C3-F0-85-AC-2D
+```
+
+**OSI Layers:**
+- IP Address – Layer 3 (Network Layer).
+- MAC Address – Layer 2 (Data Link Layer).
